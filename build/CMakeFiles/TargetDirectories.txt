@@ -1,3 +1,0 @@
-/home/ferozi/dev/Opengl/Exercise/chapter1/build/CMakeFiles/game.dir
-/home/ferozi/dev/Opengl/Exercise/chapter1/build/CMakeFiles/edit_cache.dir
-/home/ferozi/dev/Opengl/Exercise/chapter1/build/CMakeFiles/rebuild_cache.dir
